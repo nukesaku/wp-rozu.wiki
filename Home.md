@@ -1,1 +1,1 @@
-Welcome to the wp-rozu wiki!
+# [npm](npm)
