@@ -1,2 +1,2 @@
-# [npm](npm)
-## [SCSS](SCSS)
+* [npm](npm)
+  * [SCSS](SCSS)
